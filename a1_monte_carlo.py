@@ -72,7 +72,7 @@ plt.title("Зависимость оценки площади от N и масш
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("graph1.png", dpi=300, bbox_inches="tight")
+plt.savefig("plots/graph1.png", dpi=300, bbox_inches="tight")
 plt.show()
 
 # График 2
@@ -86,5 +86,5 @@ plt.yscale("log")
 plt.grid(True, which="both", alpha=0.3)
 plt.legend()
 plt.tight_layout()
-plt.savefig("graph2.png", dpi=300, bbox_inches="tight")
+plt.savefig("plots/graph2.png", dpi=300, bbox_inches="tight")
 plt.show()
